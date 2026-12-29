@@ -31,7 +31,7 @@ input,select,textarea{width:100%;padding:10px;border:1px solid var(--bd);border-
 .chk{display:flex;gap:8px;align-items:flex-start;margin-top:12px;font-weight:600}.chk input{width:auto;margin-top:6px}
 .act{display:flex;gap:8px;margin-top:8px}.act .btn{flex:1;text-align:center;padding:10px 6px;font-size:.9rem;line-height:1.4}.act small{font-weight:400;display:block}
 footer{margin:26px 0 0;background:var(--pri2);padding:18px 0;text-align:center;color:var(--mut);font-size:.9rem}
-html{scroll-behavior:smooth}.fab{position:fixed;right:14px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:50;background:var(--grn);color:#fff;font-weight:700;text-decoration:none;padding:13px 20px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.3);transition:opacity .2s}.fab.h{opacity:0;pointer-events:none}.call{display:flex;gap:8px;max-width:420px;margin:8px auto 14px}.top{background:var(--pri2);text-align:center;padding:8px 14px 1px;font-weight:700}.top .call{margin:6px auto 8px}.call a{flex:1;background:var(--grn);color:#fff;text-decoration:none;font-weight:700;font-size:1.05rem;padding:10px 4px;border-radius:10px}</style></head><body>
+html{scroll-behavior:smooth}.fab{position:fixed;right:14px;bottom:calc(84px + env(safe-area-inset-bottom,0px));z-index:50;background:var(--grn);color:#fff;border:2px solid var(--grn);font-weight:700;text-decoration:none;padding:12px 20px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.3);transition:opacity .2s;animation:blk 2s infinite}@keyframes blk{0%,49%{background:var(--grn);color:#fff}50%,100%{background:#fff;color:var(--grn)}}@media (prefers-reduced-motion:reduce){.fab{animation:none}}.fab.h{opacity:0;pointer-events:none}.call{display:flex;gap:8px;max-width:420px;margin:8px auto 14px}.top{background:var(--pri2);text-align:center;padding:8px 14px 1px;font-weight:700}.top .call{margin:6px auto 8px}.call a{flex:1;background:var(--grn);color:#fff;text-decoration:none;font-weight:700;font-size:1.05rem;padding:10px 4px;border-radius:10px}</style></head><body>
 <div class="top">সার্বিক যোগাযোগ বা তথ্যের জন্য কল করুন<div class="call"><a href="tel:01942264465">📞 01942-264465</a><a href="tel:01725888885">📞 01725-888885</a></div></div>
 <header><div class="w">
 <h1>আল-বারাকাহ ৩১৩ আবাসন সোসাইটি</h1>
@@ -74,8 +74,10 @@ var D=[["চেয়ারম্যান","মাওলানা আবু স
 ["ভাইস চেয়ারম্যান","মাওলানা নূরুল আমিন খান","খতিব, বামৈ পশ্চিমগ্রাম কেন্দ্রীয় জামে মসজিদ","01718477108"],
 ["সাধারণ সম্পাদক","মাওলানা জাকারিয়া","ইমাম ও খতিব, চকবাজার শাহী জামে মসজিদ, বামৈ","01736518777"],
 ["কোষাধ্যক্ষ","হাফেজ মুজাহিদুল ইসলাম","পরিচালক, তাহফিজুল কোরআন মডেল মাদরাসা বামৈ","01914863135"],
+["জয়েন্ট সেক্রেটারি","সৈয়দ সাদিকুল হোসাইন (সাদেক)","অধ্যক্ষ, মেটি কিডার গার্টেন স্কুল, বামৈ বড় বাজার","01719579943"],
 ["অর্থ সচিব","মুফতি আব্দুর রহমান","শিক্ষা সচিব, তাহফিজুল কোরআন মডেল মাদরাসা বামৈ","01942264465"],
-["অর্থ সচিব","হাফেজ মাওঃ মু'তাসিম বিল্লাহ সাকিব","শিক্ষক, তাহফিজুল কোরআন মডেল মাদরাসা বামৈ","01725888885"]];
+["অর্থ সচিব","হাফেজ মাওঃ মু'তাসিম বিল্লাহ সাকিব","শিক্ষক, তাহফিজুল কোরআন মডেল মাদরাসা বামৈ","01725888885"],
+["বিশেষ সদস্য","মুফতি হুসাইন আহমদ","মুহতামিম, দারুন নাজাত মহিলা মাদরাসা, বামৈ","01964717746"]];
 var A=[["লাখাই থানার প্রবীণ আলেমেদ্বীন","হাফেজ মাওলানা আব্দুল কুদ্দুস সাহেব","বামৈ"],
 ["বিশিষ্ট আলেমেদ্বীন","মাওলানা আব্দুল লতিফ সাহেব","খতিব, ভাদিকারা সরাপুর কেন্দ্রীয় জামে মসজিদ; সভাপতি, লাখাই থানা উলামা পরিষদ"],
 ["বিশিষ্ট আলেমেদ্বীন","মাওলানা সোহাইল আহমদ সাহেব","মুহতামিম, সিংহগ্রাম ইয়াসিনিয়া ইসলামিয়া মাদ্রাসা"],
@@ -102,7 +104,7 @@ function bn(n){return String(n).replace(/\d/g,function(d){return "০১২৩�
 $("dir").innerHTML=D.map(function(d){return '<div class="c p"><b>'+d[0]+'</b>'+d[1]+'<br><span class="mut">'+d[2]+'</span><br><a href="tel:'+d[3]+'">'+d[3]+'</a></div>'}).join("");
 $("adv").innerHTML=A.map(function(d){return '<div class="c p"><b>'+d[0]+'</b>'+d[1]+'<br><span class="mut">'+d[2]+'</span></div>'}).join("");
 $("rules").innerHTML=R.map(function(r){return "<li>"+r+"</li>"}).join("");
-var W=[D[4],D[5]];["w1","w2"].forEach(function(id,i){$(id).innerHTML="WhatsApp<small>"+W[i][1]+"</small><small>"+W[i][3]+"</small>";$(id).onclick=function(){if(ok())window.open("https://wa.me/88"+W[i][3]+"?text="+encodeURIComponent(msg()),"_blank")}});
+var W=D.filter(function(d){return d[0]=="অর্থ সচিব"});["w1","w2"].forEach(function(id,i){$(id).innerHTML="WhatsApp<small>"+W[i][1]+"</small><small>"+W[i][3]+"</small>";$(id).onclick=function(){if(ok())window.open("https://wa.me/88"+W[i][3]+"?text="+encodeURIComponent(msg()),"_blank")}});
 $("em").innerHTML="ইমেইল: <b>"+EMAIL+"</b>";
 var M=[["name","সদস্যের নাম *"],["share","শেয়ার সংখ্যা *","number"],["father","পিতা/স্বামীর নাম *"],["mother","মাতার নাম *"],["nid","এন.আই.ডি/জন্ম নিবন্ধন *"],["job","পেশা"],
 ["pv","স্থায়ী ঠিকানা: গ্রাম *"],["pp","পোস্ট"],["pt","থানা"],["pd","জেলা"],["cv","বর্তমান ঠিকানা: গ্রাম"],["cp","পোস্ট"],["ct","থানা"],["cd","জেলা"],["mob","মোবাইল *","tel"],["mail","ই-মেইল","email"]];
